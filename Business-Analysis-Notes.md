@@ -8,7 +8,7 @@ Defines action needs/desires not functions, focus on defining problems, not solu
 ConOps - the organizational level document that serves as a basis for organizational directives of the business and systems\
 OpsCon - describes what the system will do and why\
 - Informed by the ConOps
-- User oriented
+- User oriented\
 Once the problems are defined, alternative solutions are explored
 - e.g. alternative satellite orbital parameters for a constellation (idk, was in the wiki)
 - Analysis, modeling, simulation, and trade studies are employed to select alternative approaches.
