@@ -2,16 +2,16 @@
 A BRS is a document that categorizes the why, the how, and the what behind a development or change in a business's system.
 # Reading Notes
 ## Business or Mission Analysis
-Mission Analysis - focuses on identification of primary purpose of solution, not necessarily what the stakeholders want. \\
-Market Analysis - another term for Mission analysis, identify, characterize, and asses operational problems or opportunities in an enterprise.
-Defines action needs/desires not functions, focus on defining problems, not solutions.
-ConOps - the organizational level document that serves as a basis for organizational directives of the business and systems
-OpsCon - describes what the system will do and why
-Informed by the ConOps
-User oriented
-Once the problems are defined, alternative solutions are explored
-e.g. alternative satellite orbital parameters for a constellation (idk, was in the wiki)
-Analysis, modeling, simulation, and trade studies are employed to select alternative approaches.
+Mission Analysis - focuses on identification of primary purpose of solution, not necessarily what the stakeholders want. \
+Market Analysis - another term for Mission analysis, identify, characterize, and asses operational problems or opportunities in an enterprise.\
+Defines action needs/desires not functions, focus on defining problems, not solutions.\
+ConOps - the organizational level document that serves as a basis for organizational directives of the business and systems\
+OpsCon - describes what the system will do and why\
+Informed by the ConOps\
+User oriented\
+Once the problems are defined, alternative solutions are explored\
+e.g. alternative satellite orbital parameters for a constellation (idk, was in the wiki)\
+Analysis, modeling, simulation, and trade studies are employed to select alternative approaches.\
  
 Process Approach Activates
 1.	Review and understand enterprise mission, vision, and ConOps
