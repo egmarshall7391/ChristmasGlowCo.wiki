@@ -9,9 +9,9 @@ ConOps - the organizational level document that serves as a basis for organizati
 OpsCon - describes what the system will do and why\
 Informed by the ConOps\
 User oriented\
-Once the problems are defined, alternative solutions are explored\
-- e.g. alternative satellite orbital parameters for a constellation (idk, was in the wiki)\
-- Analysis, modeling, simulation, and trade studies are employed to select alternative approaches.\
+Once the problems are defined, alternative solutions are explored
+- e.g. alternative satellite orbital parameters for a constellation (idk, was in the wiki)
+- Analysis, modeling, simulation, and trade studies are employed to select alternative approaches.
  
 Process Approach Activates
 1.	Review and understand enterprise mission, vision, and ConOps
