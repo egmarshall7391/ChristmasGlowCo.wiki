@@ -1,7 +1,7 @@
 # Business Requirements Specification (BRS)
 A BRS is a document that categorizes the why, the how, and the what behind a development or change in a business's system.
 # Reading Notes
-## Business or Mission Analysis
+## [Business or Mission Analysis](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
 Mission Analysis - focuses on identification of primary purpose of solution, not necessarily what the stakeholders want. \
 - Market Analysis - another term for Mission analysis, identify, characterize, and asses operational problems or opportunities in an enterprise.\
 - Defines action needs/desires not functions, focus on defining problems, not solutions.\
