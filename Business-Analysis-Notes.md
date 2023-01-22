@@ -33,4 +33,6 @@ a.	Trade studies for alternatives discrimination
 7.	Provide feedback on feasibility, market factors and Alternatives 
 8.	Define preliminary deployment/support/retirement concepts
 characterize, and asses operational problems or opportunities in an enterprise.
-## IEEE 29148:2018
+## [IEEE 29148:2018](https://standards.ieee.org/ieee/29148/6937/)
+
+
