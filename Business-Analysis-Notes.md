@@ -35,7 +35,7 @@ a.	Trade studies for alternatives discrimination
 characterize, and asses operational problems or opportunities in an enterprise.
 ## [IEEE 29148:2018](https://standards.ieee.org/ieee/29148/6937/)
 Section 6.2 \
-A BA or MA defines the problem/opportunity, the solution space, and finds potential solution sets for said problem/opportunity. \
+A BA or MA defines the problem/opportunity, the solution space, and finds potential solution sets for said problem/opportunity. 
 - Also life cycle stages of project are defined
 - A preferred solution class is selected
 - support systems or services are stated
