@@ -3,7 +3,7 @@ A BRS is a document that categorizes the why, the how, and the what behind a dev
 # Reading Notes
 ## [Business or Mission Analysis](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
 Mission Analysis - focuses on identification of primary purpose of solution, not necessarily what the stakeholders want. \
-- Market Analysis - another term for Mission analysis, identify, characterize, and asses operational problems or opportunities in an enterprise.\
+- Market Analysis - another term for Mission analysis, identify, characterize, and asses operational problems or opportunities in an enterprise.
 - Defines action needs/desires not functions, focus on defining problems, not solutions.\
 ConOps - the organizational level document that serves as a basis for organizational directives of the business and systems\
 OpsCon - describes what the system will do and why\
@@ -34,5 +34,10 @@ a.	Trade studies for alternatives discrimination
 8.	Define preliminary deployment/support/retirement concepts
 characterize, and asses operational problems or opportunities in an enterprise.
 ## [IEEE 29148:2018](https://standards.ieee.org/ieee/29148/6937/)
-
+Section 6.2 \\
+A BA or MA defines the problem/opportunity, the solution space, and finds potential solution sets for said problem/opportunity. \\
+- Also life cycle stages of project are defined
+- A preferred solution class is selected
+- support systems or services are stated
+- traceability is established
 
