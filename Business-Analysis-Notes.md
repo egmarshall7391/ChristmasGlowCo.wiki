@@ -34,7 +34,7 @@ a.	Trade studies for alternatives discrimination
 8.	Define preliminary deployment/support/retirement concepts
 characterize, and asses operational problems or opportunities in an enterprise.
 ## [IEEE 29148:2018](https://standards.ieee.org/ieee/29148/6937/)
-Section 6.2 (See also [IEEE 15288:2015](https://standards.ieee.org/ieee/15288/5673/), [IEEE 12207:2017](https://standards.ieee.org/ieee/12207/5672/))
+Section 6.2 (See also [IEEE 15288:2015 6.4.1.3](https://standards.ieee.org/ieee/15288/5673/), [IEEE 12207:2017 6.4.1.3](https://standards.ieee.org/ieee/12207/5672/))
 A BA or MA defines the problem/opportunity, the solution space, and finds potential solution sets for said problem/opportunity. 
 - Also life cycle stages of project are defined
 - A preferred solution class is selected
