@@ -40,4 +40,6 @@ A BA or MA defines the problem/opportunity, the solution space, and finds potent
 - A preferred solution class is selected
 - support systems or services are stated
 - traceability is established
+a. Prepare for Business or Mission Analysis
+
 
