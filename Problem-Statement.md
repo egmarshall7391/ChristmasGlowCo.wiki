@@ -1,5 +1,5 @@
 # Problem Statement
-_Note that as of the morning of Jan 31, when I did this assignment, I do not have a sponsor as I am still waiting on two leads which are likely to pan out (they have to check if it is ok first). Due to this, I do not know what the potential clients are looking for although I should know by February 2. Thus there is no Problem Statement._
+_Note that as of the morning of Jan 31, when I did this assignment, I do not have a sponsor as I am still waiting on two leads which are likely to pan out (they have to check if it is ok first). Due to this, I do not know what the potential clients are looking for although I should know by February 2. Thus there is no Problem Statement at this time._
 # Assumptions
 * The application or website should be responsive
 * The application or website should not be overly convoluted and thus should adhere to good design principles
