@@ -1,0 +1,3 @@
+#Introduction
+Christmas Glow Co. (FGC) is a small business specilizing in the installation of decorative holiday lighting on Florida's Space-coast.
+The purpose of FGC is to maintain their Everlight dealership by delivering the best installation of holiday lighting with regards to customer satisfaction and profitability. The business is owned and primarily run by Harrison Underhill along with a few employees who work together on the installation and setup of whatever class and set of lighting the customer selects. 
