@@ -1,5 +1,5 @@
 # Problem Statement
-_Note that as of the morning of Jan 31, when I did this assignment, I do not have a sponsor as I am still waiting on two leads which are likely to pan out (they have to check if it is ok first). Due to this, I do not know what the potential clients are looking for although I should know by February 2. Thus there is no definite Problem Statement at this time as there is no problem._
+Christmas Glow Co. is a small decorative lighting company. The problem facing this company is the lack of logistical organization. This lack of organization takes the form of a lack of schedule, inventory, and cost tracking which leads to inaccurate financial and temporal estimations. This needs to be resolved in order to provide better estimations to customers, limit overruns, and better optimize the business.
 
 # Assumptions
 * Whatever the problem in the problem statement is, the application or website should address that to the level that my team can confidently build to.
