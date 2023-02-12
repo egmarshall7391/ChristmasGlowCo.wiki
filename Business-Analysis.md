@@ -17,5 +17,5 @@ The app is to be developed in sprint stages of one month. at the end of this mon
 # Project Constraints
 The application is to be ready for deployment before August 1st 2023 or the customer will terminate the partnership with the developers and continue without the application. This is for. a school project so the developers will receive in lieu of payment the rights to use this application as a part of their resume or portfolio provided they do not intentionally share it with any third parties aside from those viewing the code in their portfolio.
 # Appendix
-CGC - Christmas Glow Company, Christmas Glow Co.
+CGC - Christmas Glow Company, Christmas Glow Co. \
 Setup - a specific house's decorative holiday lighting installation
