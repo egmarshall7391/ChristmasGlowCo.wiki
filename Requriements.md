@@ -31,15 +31,15 @@
 * Assumptions must be documented and validated.
 ## Requirements Attributes
 * Attributes help in identifying, managing, and understanding requirements.
-* E.G.
-> * requirements should be uniquely identified permanently (once created)
-> * have a version number
-> * have an maintenance owner
-> * priority according to stakeholder
-> * risk valuation 
-> * captured and reasoned rationale
-> * assigned difficulty
-> * type
+### E.G.
+* requirements should be uniquely identified permanently (once created)
+* have a version number
+* have an maintenance owner
+* priority according to stakeholder
+* risk valuation 
+* captured and reasoned rationale
+* assigned difficulty
+* type
 # Sample Requirement Statement
 ## Characteristics of This Individual Requirement
 ## Requirements Language Criteria
