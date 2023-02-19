@@ -39,7 +39,13 @@
 > * risk valuation 
 > * captured and reasoned rationale
 > * assigned difficulty
-> * type
+> * Type (examples)
+> > * Functional **or** functional **and** performance, Quantitively
+> > * Interface or how the system interacts with other systems.
+> > * Process: compliance with laws, regulations; administrations requirements, relationships, and specific directives.
+> > * Quality (non-functional): measurable qualities like reliability, portability, etc.
+> > * Usability (Quality in use): IDK, not enough detail
+> > * Human factors: measurable capabilities like efficiency or satisfaction, including usability. 
 # Sample Requirement Statement
 ## Characteristics of This Individual Requirement
 ## Requirements Language Criteria
