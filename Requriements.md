@@ -60,8 +60,8 @@ When the "Start Job" button in the "Work Start and Stop" Section is pressed and 
 * Verifiable: Once in use, the system is easily testable via comparing the actual arrival time to the logged estimation window. if it is consistently inaccurate, this will be known and a fix can be investigated or the requirement adjusted.
 * Correct: Product Manager "it should have like a check-in/check-out button that send the next costumer the arrival time to their house". This requirement is based directly on that quote.
 * Conforming: The constraint follows the condition-Subject-Action-Object-Constraint format:
-> [Condition] When the "Start Job" button in the "Work Start and Stop" Section is pressed and enabled, [Subject] the Christmas Glow Co. Inventory and
-> Cost tracking Application **Shall** [Action]calculate an estimate of the time to arrival for [Object] the next customer on the list [Constraint(s) of
-> action] with an accuracy of 30 minutes for 80% of cases.
+> **[Condition]** When the "Start Job" button in the "Work Start and Stop" Section is pressed and enabled, **[Subject]** the Christmas Glow Co. Inventory 
+> and Cost tracking Application _Shall_ **[Action]** calculate an estimate of the time to arrival for **[Object]** the next customer on the list
+> **[Constraint(s) of action]** with an accuracy of 30 minutes for 80% of cases.
 ## Requirements Language Criteria
 ## Requirements attributes
