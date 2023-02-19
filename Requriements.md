@@ -68,7 +68,7 @@ When the "Start Job" button in the "Work Start and Stop" Section is pressed and 
 * There are no superlatives, subjective language, vague pronouns (the application is addressed as such), ambiguous terms, open-ended/non-verifiable, comparative phrases, loopholes (states what it does directly), and terms of totality (at least 80% instead of all)
 * Incomplete references: the reset of the attributes are found below, as required by the assignment, (partially) completing the requirement.
 ## Requirements attributes
-* Identification: Requirement ID: "Start Job button enable"
+* Identification: Requirement ID: "Start Job button enable process 1"
 * Version number: 1.0
 * Owner(s)
 > * Developer Owner: Elliot Marshall
@@ -77,4 +77,4 @@ When the "Start Job" button in the "Work Start and Stop" Section is pressed and 
 * Risk: undetermined due to lack of information
 * Rational: In order to provide better customer service, customers are to be texted updated arrival times when they are the next on the list for installation that day. This is done to prevent surprises to the customer and allow for pre-arrival activities (bringing pets inside, moving vehicles, etc.)
 * Difficulty: undetermined due to lack of information
-* Type: Quality. The requirement specifies the estimative error.
+* Type: This is a product requirement as it specifies what the application should do, not how to go about doing it.
