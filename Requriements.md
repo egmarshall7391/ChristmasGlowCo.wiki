@@ -59,9 +59,22 @@ When the "Start Job" button in the "Work Start and Stop" Section is pressed and 
 * Feasible: The estimation of how long a house will take will be preloaded into the database by the manager or owner, possibly assisted by previous data, and the travel time will be based on a third party's approximation. However, the closeness of locations located together should ensure that the estimation deviation remains low.
 * Verifiable: Once in use, the system is easily testable via comparing the actual arrival time to the logged estimation window. if it is consistently inaccurate, this will be known and a fix can be investigated or the requirement adjusted.
 * Correct: Product Manager "it should have like a check-in/check-out button that send the next costumer the arrival time to their house". This requirement is based directly on that quote.
-* Conforming: The constraint follows the condition-Subject-Action-Object-Constraint format:
+* Conforming: The constraint follows the Condition-Subject-Action-Object-Constraint format:
 > **[Condition]** When the "Start Job" button in the "Work Start and Stop" Section is pressed and enabled, **[Subject]** the Christmas Glow Co. Inventory 
 > and Cost tracking Application _Shall_ **[Action]** calculate an estimate of the time to arrival for **[Object]** the next customer on the list
-> **[Constraint(s) of action]** with an accuracy of 30 minutes for 80% of cases.
+> **[Constraint(s) of action]** with an accuracy of 30 minutes for at least 80% of cases.
 ## Requirements Language Criteria
+* Now how is stated, only what
+* there are no superlatives, subjective language, vague pronouns (the application is addressed as such), ambiguous terms, open-ended/non-verifiable, comparative phrases, loopholes (states what it does directly), and terms of totality (at least 80% instead of all)
+* Incomplete references: the reset of the attributes are found below, as required by the assignment, (partially) completing the requirement.
 ## Requirements attributes
+* Identification: Requirement ID: "Start Job button enable"
+* Version number: 1.0
+* Owner(s)
+> * Developer Owner: Elliot Marshall
+> * Customer Owner: Anthony Underhill
+* Stakeholder Priority: High
+* Risk: undetermined due to lack of information
+* Rational: In order to provide better customer service, customers are to be texted updated arrival times when they are the next on the list for installation that day. This is done to prevent surprises to the customer and allow for pre-arrival activities (bringing pets inside, moving vehicles, etc.)
+* Difficulty: undetermined due to lack of information
+* Type: Quality. The requirement specifies the estimative error.
