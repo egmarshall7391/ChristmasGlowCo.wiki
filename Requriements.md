@@ -64,8 +64,8 @@ When the "Start Job" button in the "Work Start and Stop" Section is pressed and 
 > and Cost tracking Application _Shall_ **[Action]** calculate an estimate of the time to arrival for **[Object]** the next customer on the list
 > **[Constraint(s) of action]** with an accuracy of 30 minutes for at least 80% of cases.
 ## Requirements Language Criteria
-* Now how is stated, only what
-* there are no superlatives, subjective language, vague pronouns (the application is addressed as such), ambiguous terms, open-ended/non-verifiable, comparative phrases, loopholes (states what it does directly), and terms of totality (at least 80% instead of all)
+* No "how" is stated, only "what"
+* There are no superlatives, subjective language, vague pronouns (the application is addressed as such), ambiguous terms, open-ended/non-verifiable, comparative phrases, loopholes (states what it does directly), and terms of totality (at least 80% instead of all)
 * Incomplete references: the reset of the attributes are found below, as required by the assignment, (partially) completing the requirement.
 ## Requirements attributes
 * Identification: Requirement ID: "Start Job button enable"
