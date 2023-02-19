@@ -47,6 +47,21 @@
 > > * Usability (Quality in use): IDK, not enough detail
 > > * Human factors: measurable capabilities like efficiency or satisfaction, including usability. 
 # Sample Requirement Statement
+
+When the "Start Job" button in the "Work Start and Stop" Section is pressed and enabled, the Christmas Glow Co. Inventory and Cost tracking Application shall calculate an estimate of the time to arrival for the next customer on the list with an accuracy of 30 minutes for 80% of cases.
+
 ## Characteristics of This Individual Requirement
+* Necessity: This requirement is an essential capability of the prospective Application. 
+* Appropriate: This requirement is specific about what is calculated when the specific action occurs. Further more the button feature was specifically requested by the product manager.
+* Unambiguous: This requirement leaves no room for misinterpretation of what one of the functions of the "Start Job" button does or its estimation constraints.
+* Complete: This requirement specifies what is calculated and to what accuracy it calculates to along with the amount of error.
+* Singular: While a lot more will happen when the "Start Job" button is pressed, this is a single one of the requirements of that button which is a more complex collection of features itself
+* Feasible: The estimation of how long a house will take will be preloaded into the database by the manager or owner, possibly assisted by previous data, and the travel time will be based on a third party's approximation. However, the closeness of locations located together should ensure that the estimation deviation remains low.
+* Verifiable: Once in use, the system is easily testable via comparing the actual arrival time to the logged estimation window. if it is consistently inaccurate, this will be known and a fix can be investigated or the requirement adjusted.
+* Correct: Product Manager "it should have like a check-in/check-out button that send the next costumer the arrival time to their house". This requirement is based directly on that quote.
+* Conforming: The constraint follows the condition-Subject-Action-Object-Constraint format:
+> [Condition] When the "Start Job" button in the "Work Start and Stop" Section is pressed and enabled, [Subject] the Christmas Glow Co. Inventory and
+> Cost tracking Application **Shall** [Action]calculate an estimate of the time to arrival for [Object] the next customer on the list [Constraint(s) of
+> action] with an accuracy of 30 minutes for 80% of cases.
 ## Requirements Language Criteria
 ## Requirements attributes
