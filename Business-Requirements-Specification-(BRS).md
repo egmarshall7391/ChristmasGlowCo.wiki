@@ -32,7 +32,7 @@ External divisions may include:
 - https://www.christmasglowsco.com/about
 - Tony Underhill (project manager)
 
-# 3. Business management requirements
+# 3. Business Management Requirements
 ## 1. Business environment
 - Drivers and employees are on the road most of the times so it is imperative to maximize software portability.
 - Most competition has switched their business operation to mainly digital.
@@ -192,7 +192,7 @@ Evaluation:
 IT: Information Technology
 Android: The Android mobile operating system
 
-# Business Analysis Questions:
+## Business Analysis Questions:
 1. What kind of training will employees need to use the new system effectively?
 2. What are the expected benefits of implementing the proposed system?
 3. What are the most critical features of the proposed system that will expect to improve efficiency of the business?
@@ -210,3 +210,28 @@ B. Revision Notice: revision 2, document 5
 1.3 Business Overview \
 1.4 Definitions \
 1.5 Major Stakeholders \
+2. References \ 
+3. Business Management Requirements \
+3.1 Business Environment \
+3.2 Mission, Goals, and Objectives \
+3.3 Business Model \
+3.4 Information Environment \
+4. Business Operational Requirements \
+4.1 Business Processes \
+4.2 Business Operational Policies and Rules \
+4.3 Business Operational constraints \
+4.4 Business Operational Modes \
+4.5 Business Operational Quality \
+4.6 Business Structure \
+5. Preliminary Operational Concept of Proposed System \
+5.1 Preliminary Operational Concept \
+5.2 Preliminary Operational Scenarios \
+6. Other Preliminary Life-Cycle Concepts \
+6.1 Preliminary Acquisition Concept \
+6.2 Preliminary Deployment Concept \
+6.3 Preliminary Support Concept \
+6.4 Preliminary Retirement Concept \
+7. Project Constraints
+8. Appendix
+8.1 Acronyms and Abbreviations
+8.2 Business Analysis Questions
