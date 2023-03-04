@@ -204,9 +204,9 @@ A. Title: Christmas Glow Co. Inventory and Labor Tracking Application.
 B. Revision Notice: revision 2, document 5
 ## 2.2 Front Matter
 ### Contents
-1. Introduction
-1.1 Business Purpose
-1.2 Business Scope
-1.3 Business Overview
-1.4 Definitions
-1.5 Major Stakeholders
+1. Introduction \\
+1.1 Business Purpose \\
+1.2 Business Scope \\
+1.3 Business Overview \\
+1.4 Definitions \\
+1.5 Major Stakeholders \\
