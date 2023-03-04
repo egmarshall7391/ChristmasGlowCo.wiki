@@ -162,25 +162,25 @@ Evaluation:
 - The accountant may use the system to view/create/update customer accounts.
                  
 # 6. Other preliminary life-cycle concepts
-## 6.1 Preliminary acquisition concept
+## 1 Preliminary acquisition concept
 - The application will be under the form of an IOS application.
 - The application must abide by the business and functional requirements demanded by the stakeholder.
 - The application must be acquired by the deadline.
 - The stakeholder wants to reserve the sole right to the application and data.
 - The application must meet the design requirement.
 - The application must be registered, documented, and tested before acquisition. 
-## 6.2 Preliminary deployment concept
+## 2 Preliminary deployment concept
 - The application must be tested and finalized for functional features, and correctly documented.
 - Stakeholders feedback is required before moving on to the next phase of development.
 - After validation, the application will be install on one of the company devices to test the final product.
 - All employees must go through basic training for the application before it is fully implemented into regular business operation.
 - Finally, company will provide extra devices with the included application to the employee if the stakeholders are satisfied with the final product.
-## 6.3 Preliminary support concept
+## 3 Preliminary support concept
 - The stakeholders may depend on the developers or hire their own technician to help support the application.
 - Updates should be available but not too often since the application doesn't require a lot of support.
 - Backup data systems should be supported.
 - Employees who are proficient with the applications will continue to train new employees how to operate it.
-## 6.4 Preliminary retirement concept
+## 4 Preliminary retirement concept
 - The application may be retired when there are better alternatives availability.
 - The application may be retired when there's a change in business model and operation.
 - The application may be retired when the hardware it is operating on is out-of-date and moving on to a newer generation hardware is necessary.
@@ -188,11 +188,11 @@ Evaluation:
 - The project must finish by August of the year 2023.
 - Prototypes must require stakeholder feedback.
 # 8. Appendix
-## 8.1 Acronyms and abbreviations
+## 1 Acronyms and abbreviations
 IT: Information Technology
 Android: The Android mobile operating system
 
-## Business Analysis Questions:
+## 2 Business Analysis Questions:
 1. What kind of training will employees need to use the new system effectively?
 2. What are the expected benefits of implementing the proposed system?
 3. What are the most critical features of the proposed system that will expect to improve efficiency of the business?
