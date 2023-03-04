@@ -245,6 +245,9 @@ B. Revision Notice: revision 2, document 5
 9.2.5 Acronyms and Abbreviations
 ## 2.3 Definations 
 - Android: The Android mobile operating system
-## 2.4 Acronyms and Abbreviations
+## 2.4 References
+- Anthony Underhill (Project Manager)
+- Harrison Underhill (Product owner)
+## 2.5 Acronyms and Abbreviations
 - IT: Information Technology
 - CGC: Christmas Glow Co.
