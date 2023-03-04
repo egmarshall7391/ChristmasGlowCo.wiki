@@ -1,64 +1,63 @@
 # 1. Introduction
 ## 1. Business purpose
-- Christmas Glows Company is a small business specializing in the installation of decorative holiday lighting but also do regular commercial installations with commission. 
--  With all businesses turning towards a digital and automated business model, Chirstmas Glows Company must adapt in order to remain competitive and meet the changing needs of their customers.
--  The proposed system will help automate and migrate Chirstmas Glows Company's business operation to mostly digital to be more efficient. By automating manual tasks, the company and its employees will potentially reduce human errors and save time.
+- Christmas Glow Co. is a small business specializing in the installation of decorative holiday lighting through their Everlight franchise.
+- With all business looking to increase efficiency through the use of technology, Christmas Glow Co. must adapt in order to remain competitive and meet the needs of their customers.
+- The proposed application will help increase efficiency by providing a more automated manner with which to track inventory and labor. 
 ## 2. Business scope
-- Christmas Glows Company, a decorative light installation company, operates within the Florida's space coast specifically: Titusville, Mims, Cape Canaveral, Merritt Island, Cocoa Beach, Cocoa, Rockledge, Viera, Palm Shores, Melbourne , Palm Bay, Indialantic, Satellite Beach, Melbourne Beach, Indian Harbour Beach, Grant-Valkaria, and Malabar.
-- The range of business activities includes: quoting, designing, installing decorative lighting projects for residential and commercial properties.
-- The business involves interactions between employees, with the suppliers and customers.
-- The scope of the system being developed is an iPad application that will automate most business operations that include scheduling, inventory managing, progress tracking, and quote generating for employees. 
+- Christmas Glow Co. is a decorative light installation company that operates within the Florida's space coast, more specifically: Titusville, Mims, Cape Canaveral, Merritt Island, Cocoa Beach, Cocoa, Rockledge, Viera, Palm Shores, Melbourne , Palm Bay, Indialantic, Satellite Beach, Melbourne Beach, Indian Harbor Beach, Grant-Valkaria, and Malabar FL..
+- The range of business activities includes: quoting, designing, installing decorative lighting setups ranging from temporary to permanent.
+- The business expects positive interactions between employees, and with the suppliers and customers.
+- The scope of the system being developed is an android tablet application that will collect data on labor, time to completion, and cost while sending customers a text when that customer is next up for installation.
 - The proposed system is assumed to be exclusively used by the employees of the company to streamline daily tasks and improve company's efficiency.
 - The scope of the system does not include working with external entities. 
 ## 3. Business overview
 Internal divisions may include:
-- The owner of the Company Harry Underhil that's managing the basic operation and hiring employees for the company.
-- Head employees that are in charge of a specific team of employee staffs for each individual projects.
-- The accountants are responsible for keeping track of clients and suplliers transactions.
-- The inventory manager has the job of keeping track of inventory, what's coming in and out.
+- The owner of the Company Harrison Underhill who manages the basic operations as well as hiring for the company.
+- The accountant (Harrison Underhill) is responsible for keeping track of clients and suppliers transactions.
+- The inventory manager, Anthony Underhill, has the job of keeping track of inventory.
 - Inventory manager will be able to generate a quote based on the supplies and service fee of a specific project.
 External divisions may include:
 - Users placing orders and receiving invoices and quotes.
-- Competitors are trying to get the most out of the market.
-- Regulators and suppliers may interfere with paperwork and supply chain.
+- Competitors which are trying to get the most out of the market.
+- Regulators and suppliers may interfere with increased paperwork and the supply chain.
 
 ## 4. Definitions 
+- CGC: Christmas Glow Co. (note that Co. is not fully spelled out)
 
 ## 5. Major stakeholders 
-- The major stakeholders are the clients (the Christmas Glows Company owner Harry Underhill, and the project manager Tony Underhill).
+- The major stakeholders are the primary clients (the Christmas Glows Company owner Harry Underhill, and the project manager Tony Underhill).
 - The users (company employees, including the inventory manager).
-- The software engineers develope, test, perform maintenance, and retirement plan for the propsed system.
+- The software engineers develop, test, perform maintenance, and construct a retirement plan for the proposed system.
 # 2. References
 - https://www.christmasglowsco.com/about
 - Tony Underhill (project manager)
 
 # 3. Business management requirements
 ## 1. Business environment
-- Drivers and employees are on the road most of the times so it requirement the maximum software portabliity.
-- Many competitons switched their business operation to mainly digital.
-- One of the main suppliers is Amazon, an online retailer.
+- Drivers and employees are on the road most of the times so it is imperative to maximize software portability.
+- Most competition has switched their business operation to mainly digital.
+- Aside from Everlight, the two main suppliers are the Home Depot and Amazon.
 - Hard-copied data and documents are difficult to keep track off.
 ## 2. Mission, goals, and objectives
-- The goals and objective of the company is to successfully deliver and complete 25 projects by the end of 2023.
+- The goals and objective of the company is to successfully deliver and complete 25 permanent installations by the end of 2023.
 - Their mission is to "serve customers and make the holidays affordable for everyone with honorable services and expectations."
-- With the proposed system, labor cost will be reduced, which will lead to more afforable price.
-- The proposed system will automate business operations, to be more time efficient, to reduce human errors, which might lead to better customer experience and feedback.
+- With the proposed system, labor cost will be reduced, which will lead to more affordable pricing.
+- The proposed system will automate business operations, increase efficiency, reduce human error and lead to a better customer experience.
 
 ## 3. Business model
 - To efficiently save time, money and human resources.
 - To offer the best quality work and products based on the price of the selected packages.
-- To create job opportunities within young adults that requires high-school diploma as a job requirement.
 - To maximally utilize and take advantage of the potential of the decorative lighting industry.
-- To achieve its business mission, the business will have to complete several methods like: Personnalization (offering multiple choices and packages for the cutomers to select from), Localization (The business' focus is around the Florida's space coast area), Distribution (the business will provide their services to the customers through the phone, in person, or though the company's website, Partnership (the business is partnering up with suppliers and similar business operation to achieve the best outcome for all parties involved).
+- To achieve its business mission, the business will have to use several methods such as: Personalization (offering multiple choices and packages for the cutomers to select from), Localization (The business' focus is around the Florida's space coast area), Distribution (the business will provide their services to the customers through the phone, in person, or though the company's website, Partnership (the business is partnering up with suppliers and similar business operation to achieve the best outcome for all parties involved).
 
 ## 4. Information environment
-- Customers are being served and the priority of a specific project will be based on the commissioned price, project deadline, and the earlier placed order will likey be entered into the system first.
-- The system will be developed as an IOS application that will be available on mupltiple employee devices that was handed out by the business owner.
-- The system requires the collection of inventory items, clients and supllier transactions and invoices, customer quotes, scheduling including projects start time, end time, and supllier delivery time.
+- Customers are being served and the priority of a specific project will be based on the commissioned price, project deadline, and the earlier placed order will be entered into the system first.
+- The system will be developed as an Android application that will be available on managerial devices that will be handed out by the business owner.
+- The system requires the collection of inventory items, clients and supplier transactions and invoices, customer quotes, scheduling including projects start time, end time, and supplier delivery time.
 - The system should notify the customer when their project is next.
 - The system should include delivery routes and addresses.
-- If multiple projects are running, a project portfolio must be created to determine the priority of a specific system, and the contraints to make changes to existing systems. 
-- Database should have contraints on sensitive information, regulating who and how should enter and access the information within the database.
+- If multiple projects are running, a project portfolio must be created to determine the priority of a specific system, and the constraints to make changes to existing systems. 
+- Database should have constraints on sensitive information, regulating who and how should enter and access the information within the database.
 - There should be a long term plan to provide maintenance, update, and retire the system. 
 # 4. Business operational requirements
 ## 1. Business processes
@@ -71,11 +70,11 @@ Business Process #1: Employee Management
 - System Interfaces: GPS tracking for employee check-in and check-out.
 
 Business Process #2: Inventory Management
-1. Inventory Tracking: The apllication will monitor supply of lights and decoration coming in and out of storage.
+1. Inventory Tracking: The application will monitor the supply of lights and decoration coming in and out of storage.
 - System Interfaces: Inventory tracking database within application.
 2. Supply Restocking: The application will automatically restock supplies that are running low.
 - System Interfaces: Automatic ordering system.
-3. Delivery tracking: The application will track information of delivery and update inventory.
+3. Delivery tracking: The application will track information relating to the time of delivery and update inventory.
 - System Interfaces: Delivery tracking system including destination, time, content, and the price of each delivery.
 
 Business Process #3: Customer Management
@@ -114,14 +113,14 @@ Evaluation:
 3. The business shall have employee training sessions to be able to operate the business in an unsteady state.
 4. The operation shall arrange tasks based on their priority and severity when operating in an unsteady state.
 ## 5. Business operational quality
-1. Reliablity: All installed product must be able to last a reasonable amount of time of the quoted price.
+1. Reliability: All installed product must be able to last a reasonable amount of time of the quoted price.
 2. Efficiency: Projects must be completed within the contracted timeframe and cost.
 3. Customer Satisfaction: All business processes must meet customer expectation.
 4. Safety: All business practice must follow industry standard safety code.
 ## 6. Business structure
 - The business structure is divided as follows: The business owner is at the top of the company, managing project head-supervisors that manage multiple assigned employee staffs for a specific project; the inventory manager works with the owners and supervisors to quote the costs and supplies for projects, also working with the customers. The inventory manager also works with the accountant to create financial reports and decisions.
-- The business owner manages the whole scope of the business and have access to all information. The superviors and staffs are only allowed to access the inventory and information of a specific project, but not the entire inventory or related financial information. The inventory manager will only have access to the inventory and the ability to resupply and quote it to the accountant, but will not have to ability to access all financial information because that is the sole responsibility of the accountant. 
-- The bussiness operate and is available within the Florida's space coast. 
+- The business owner manages the whole scope of the business and have access to all information. The supervisors and staffs are only allowed to access the inventory and information of a specific project, but not the entire inventory or related financial information. The inventory manager will only have access to the inventory and the ability to resupply and quote it to the accountant, but will not have to ability to access all financial information because that is the sole responsibility of the accountant. 
+- The business operate and is available within the Florida's space coast. 
 - Business employees share a variety of company resources which include delivery vehicles, company computers and tablets. 
 # 5. Preliminary operational concept of proposed system
 ## 5.1 Preliminary operational concept
@@ -131,7 +130,7 @@ Evaluation:
 - The application must update information according to the inventory and schedule according to the current time.
 - The application must be accessible and easy to navigate and operate.
 ### b) description of the proposed system;
-- The proposed system is an IOS application used by employees to keep track of inventory and customer accounts and history, provide real-time information for employees, resupply inventory, file financial reports, and update information as needed. Only specfic roles in the company will have access to certain information and functionalities.
+- The proposed system is an IOS application used by employees to keep track of inventory and customer accounts and history, provide real-time information for employees, resupply inventory, file financial reports, and update information as needed. Only specific roles in the company will have access to certain information and functionalities.
 ### c) modes of system operation;
 - The application has two modes of operation: offline and online mode.
 - When online, the application will function under a cloud-based system to backup information.
@@ -155,7 +154,7 @@ Evaluation:
 - IT technicians may use the system to test the robustness of the system, to support and update the system, and discover any potential problems with the system.
 4. Scheduling: 
 - Head supervisors may use the system to view/update project schedule.
-- Staffs may use the system to find out informations about a specific project.
+- Staffs may use the system to find out information about a specific project.
 - Sales associate may also use the system to view/update project schedule in accordance with customer agreements.
 5. Transactions: 
 - The accountant may use the system to view/create/update customer quotes and transactions.
@@ -166,10 +165,10 @@ Evaluation:
 ## 6.1 Preliminary acquisition concept
 - The application will be under the form of an IOS application.
 - The application must abide by the business and functional requirements demanded by the stakeholder.
-- The application must be aquired by the deadline.
+- The application must be acquired by the deadline.
 - The stakeholder wants to reserve the sole right to the application and data.
 - The application must meet the design requirement.
-- The application must be registered, documented, and tested before aquisition. 
+- The application must be registered, documented, and tested before acquisition. 
 ## 6.2 Preliminary deployment concept
 - The application must be tested and finalized for functional features, and correctly documented.
 - Stakeholders feedback is required before moving on to the next phase of development.
@@ -191,10 +190,13 @@ Evaluation:
 # 8. Appendix
 ## 8.1 Acronyms and abbreviations
 IT: Information Technology
-IOS: Iphone Operating System
+Android: The Android mobile operating system
 
 # Business Analysis Questions:
 1. What kind of training will employees need to use the new system effectively?
 2. What are the expected benefits of implementing the proposed system?
 3. What are the most critical features of the proposed system that will expect to improve efficiency of the business?
 4. What are the budget and timeline to complete and implement the proposed system?
+
+# 9 Identification
+## 9.2.1: Name: Christmas Glow Co. Inventory and Labor Tracking Application.
