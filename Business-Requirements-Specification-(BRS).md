@@ -231,7 +231,7 @@ B. Revision Notice: revision 2, document 5
 6.2 Preliminary Deployment Concept \
 6.3 Preliminary Support Concept \
 6.4 Preliminary Retirement Concept
-7. Project Constraints \
+7. Project Constraints
 8. Appendix \
 8.1 Acronyms and Abbreviations \
 8.2 Business Analysis Questions \
