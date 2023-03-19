@@ -20,7 +20,12 @@ Application Related Questions
 * What classes of installation do you do (temporary, permanent, etc., should have 3)
 * Are customers who are geographically close typically have similar installation classes
 * What kind of devices do you have. Are they connected to the internet at all times in your installation territory or is signal sometimes lost (determines whether or not to make the data cloud based or device based) 
-* Do you expect other users in the near term (this upcoming year)?
+* Do you expect other users in the near term (this upcoming year) and do they have any limitations requiring accessibility features (should be no on both accounts)
+* Do you have any interface-specific requests?
+* Do you have any Requirements regarding how the data is kept? (should be no, or simple like Excel file)
+* Any business-specific rules we should keep in mind while developing the application? (Everlight and Christmas Glow Co.)
+* Any regulations we need to know about in order to comply with?
+* Any further comments?
 ### Prototypes
 The plan for the prototypes is to make a fake application diagram and illustrate dynamic movement through different frames. This will inform us whether or not the setup, and the information content works with the business.
 ### User Stories
