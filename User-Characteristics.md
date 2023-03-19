@@ -14,7 +14,14 @@ Application Related Questions
 * Do you expect to use third party software (like Excel or G-Sheets) to display the data?
 * Can you rank what you need to track in order of importance?
 * (For each item) Why keeps you from currently tracking it?
-
+* Walk me through an installation from first contact to last.
+* (If not addressed) Are you responsible for advertisement?
+* (If not addressed) Do you need to catalog inventory as it is purchased, delivered, and/or installed?
+* What classes of installation do you do (temporary, permanent, etc., should have 3)
+* Are customers who are geographically close typically have similar installation classes
+* What kind of devices do you have. Are they connected to the internet at all times in your installation territory or is signal sometimes lost (determines whether or not to make the data cloud based or device based) 
+* Do you expect other users in the near term (this upcoming year)?
 ### Prototypes
+The plan for the prototypes is to make a fake application diagram and illustrate dynamic movement through different frames. This will inform us whether or not the setup, and the information content works with the business.
 ### User Stories
-
+As there is only one owner/user of the application, we will limit the User-Stories interview to him for the time being. 
