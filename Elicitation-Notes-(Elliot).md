@@ -1,4 +1,4 @@
-## general Techniques
+## General Techniques
 * Interviews: The process of directly asking the stakeholders what they want in their product. More specifically, this technique attains the desires of the stakeholders (in relation to the product) in their own words which gives the BA a basis to work with.
 * Scenarios: Asking for the results (outputs) of what-ifs or how-tos (inputs). This breaks the elicitation down into functions that the development team programs in to the product.
 * Prototypes: Presenting possible solutions for critique lets the BA refine their guesses as to what the stakeholders actually want/need even if they cannot directly articulate it from the get-go.
