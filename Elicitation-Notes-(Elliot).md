@@ -22,3 +22,5 @@ Identifying the stakeholders involves finding and listing everyone who is in som
 * Operational Environment: The constraints relating to how the product functions. For example, the system requirements required to run Microsoft Word: lightweight enough to fit on grandmother's computer, yet still implementing all the Goals.
 * Organizational Environment: The constraints related to how the business itself runs. For example, Microsoft Word must integrate well with other parts of Office and Windows while not extending its scope to become an integral part of the OS. 
 ## Further notes not listed here as they are in a notebook. I find writing notes by hand and not keyboard allows me to remember better.
+
+# [User Characteristics Page](https://github.com/egmarshall7391/ChristmasGlowCo/wiki/User-Characteristics)
