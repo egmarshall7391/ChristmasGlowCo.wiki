@@ -22,3 +22,4 @@ A minimum set of stakeholders may consist of users and acquirers, the developmen
 - Business rules: Rules and laws of operation of a business. It's important to know the rules of the business you are working with that business. Make sure that your software complies with the business rules constraints and requirements.
 - The operational environment: It's important to recognize the environment that the system is operating on. This might include environmental and resource constraints and limitations to be able to maximize the system to operate in a specific environment.
 - The organizational environment: How the business is organized with different positions and views. It is important to recognize factors that will influence the business process such as the organization's structure, culture, and internal politics.
+[User Characteristics](https://github.com/egmarshall7391/ChristmasGlowCo/wiki/User-Characteristics)
